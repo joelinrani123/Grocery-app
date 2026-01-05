@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Website</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+
+<!-- font cnd link -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+ <!-- css file link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!-- header start -->
+
+<header class="header">
+  <a href="#" class="logo">
+     <i class="fa-solid fa-cart-shopping"></i> Freshcart </a>
+
+<nav class="navbar">
+    <a href="#home">home</a>
+    <a href="#features">features</a>
+    <a href="#products">products</a>
+    <a href="#categories">categories</a>
+    <a href="#review">review</a>
+    <a href="#blogs">blogs</a>
+</nav>
+
+<div class="icons">
+    <div class="fas fa-bars" id="menu-btn"></div>
+    <div class="fas fa-search" id="search-btn"></div>
+    <div class="fas fa-shopping-cart" id="cart-btn"></div>
+    <div class="fas fa-user" id="login-btn"></div>
+</div>
+
+<form action="" class="search-form">
+    <input type="search" id="search-box" placeholder="search here...">
+    <label for="search-box" class="fas fa-search"></label>
+</form>
+
+<div class="shopping-cart">
+    <div class="box">
+        <i class="fas fa-trash"></i>
+        <img src="assets/green-striped-ripe-watermelon-with-slice-cross-section-isolated-white-background-with-copy-space-text-images-special-kind-berry-sweet-pink-flesh-with-black-seeds-side-view.jpg" height="120px" width ="140px" alt="">
+        <div class="content">
+            <h3>watermelon</h3>
+            <span class="price">$4.99/-</span>
+            <span class="quantity">qty : 1</span>
+        </div>
+    </div>
+
+    <div class="box">
+        <i class="fas fa-trash"></i>
+        <img src="assets/red-onion-whole-isolated-white.jpg"height="120px" width ="140px" alt="">
+        <div class="content">
+            <h3>Onion</h3>
+            <span class="price">$4.99/-</span>
+            <span class="quantity">qty : 1</span>
+        </div>
+    </div>
+ 
+    <div class="box">
+        <i class="fas fa-trash"></i>
+        <img src="assets/raw-fresh-chicken-meat.jpg" height="120px" width ="140px" alt="">
+        <div class="content">
+            <h3>Chicken</h3>
+            <span class="price">$4.99/-</span>
+            <span class="quantity">qty : 1</span>
+        </div>
+       </div>
+
+    <div class="total">total : $19.69/-</div>
+        <a href="#" class="btn">checkout</a>
+    </div>
+
+<form action="" class="login-form">
+    <h3>login now</h3>
+    <input type="email" placeholder="your email" class="box">
+    <input type="password" placeholder="your password" class="box">
+    <p>forget your password <a href="#">click here</a></p>
+    <p>don't have an account <a href="#">create now</a></p>
+    <input type="submit" value="login now" class="btn">
+</form>
+
+</header>
+
+<!-- header end -->
+
+
+<!-- home section start -->
+
+<section class="home" id="home">
+
+    <div class="content">
+        <h3>fresh and <span>organic</span> products for your</h3>
+        <p>Simple, reliable, and affordable grocery shopping.</p>
+
+        <a href="#" class="btn">show now</a>
+    </div>
+
+</section>
+<!-- home section end -->
+
+
+<!-- features section start -->
+
+<section class="features" id="features">
+    <h1 class="heading">our <span>features</span></h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <img src="assets/fresh_grocery_bowl_hq-removebg-preview.png" height="200px" alt="img">
+            <h3>fresh and organic</h3>
+            <p>We provide farm-fresh and organic groceries carefully sourced to maintain quality, nutrition, and freshness for your everyday needs.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+        <div class="box">
+            <img src="assets/delivery_scooter_hq-removebg-preview.png" height="200px" alt="img">
+            <h3>free delivery</h3>
+            <p>Enjoy fast and free delivery right to your doorstep, ensuring your groceries arrive fresh, safe, and on time.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+        <div class=" box">
+            <img src="assets/payment success.png" height="200px" alt="img">
+            <h3>easy payments</h3>
+            <p>Make secure and hassle-free payments using multiple options including cards, UPI, and digital wallets.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- features section end -->
+
+<!-- products section start -->
+
+<section class="products" id="products">
+    <h1 class="heading">our <span>products</span></h1>
+    <div class="swiper product-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide box">
+                <img src="assets/orange.png" alt="img">
+                <h3>fresh orange</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+             <div class="swiper-slide box">
+                <img src="assets/red-onion-whole-isolated-white.jpg" alt="img">
+                <h3>fresh onion</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+             <div class="swiper-slide box">
+                <img src="assets/raw-fresh-chicken-meat.jpg" alt="img">
+                <h3>fresh meat</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+             <div class="swiper-slide box">
+                <img src="assets/cabbage.png" alt="img">
+                <h3>fresh cabbage</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="swiper product-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide box">
+                <img src="assets/potato-11528347247gdnhhmgtyo-removebg-preview.png" alt="img">
+                <h3>fresh potato</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+             <div class="swiper-slide box">
+                <img src="assets/avacado-removebg-preview.png" alt="img">
+                <h3>fresh avocado</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+             <div class="swiper-slide box">
+                <img src="assets/carrot-removebg-preview.png" alt="img">
+                <h3>fresh carrot</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+             <div class="swiper-slide box">
+                <img src="assets/green_lemon-removebg-preview.png" alt="img">
+                <h3>green lemon</h3>
+                <div class="price"> $4.99/- - 10.99/- </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- products section end -->
+
+<!-- categories section start -->
+
+<section class="categories" id="categories">
+    <h1 class="heading">product <span>categories</span></h1>
+    <box class="box-container">
+
+        <div class="box">
+            <img src="assets/veg_basket-removebg-preview.png" alt="">
+            <h3>vegetables</h3>
+            <p>upto 45% off</p>
+            <a href="#" class="btn">shop now</a>
+        </div>
+
+         <div class="box">
+            <img src="assets/fru-removebg-preview.png" alt="">
+            <h3>fresh fruits</h3>
+            <p>upto 45% off</p>
+            <a href="#" class="btn">shop now</a>
+        </div>
+
+         <div class="box">
+            <img src="assets/dairy-removebg-preview.png" alt="">
+            <h3>dairy products</h3>
+            <p>upto 45% off</p>
+            <a href="#" class="btn">shop now</a>
+        </div>
+
+         <div class="box">
+            <img src="assets/meat-removebg-preview.png" alt="">
+            <h3>fresh meat</h3>
+            <p>upto 45% off</p>
+            <a href="#" class="btn">shop now</a>
+        </div>
+    </box>
+</section>
+
+
+<!-- categories section end -->
+
+<!-- js file link -->
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
